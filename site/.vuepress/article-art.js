@@ -1,3 +1,6 @@
+import nov30Other from './article-art/windows-system-proxy-two-clients.json'
+import nov30Privacy from './article-art/firefox-doh-status.json'
+import nov30Version from './article-art/tor-browser-16-0-3.json'
 import threeXuiReality from './article-art/3x-ui-vless-reality.json'
 import shandianshuOffer from './article-art/shandianshu-offer.json'
 import hiddifySetup from './article-art/hiddify-setup.json'
@@ -18,6 +21,9 @@ import manualSubscriptionImport from './article-art/manual-subscription-import.j
 import genieProject from './article-art/genie-4-project-genie.json'
 
 export const articleArtwork = {
+  'windows-system-proxy-two-clients': nov30Other,
+  'firefox-doh-status': nov30Privacy,
+  'tor-browser-16-0-3': nov30Version,
   '3x-ui-vless-reality': threeXuiReality,
   'shandianshu-offer': shandianshuOffer,
   'hiddify-setup': hiddifySetup,

@@ -30,6 +30,58 @@ export const toolResources = [
 
 export const articles = [
   {
+    "id": "windows-system-proxy-two-clients",
+    "topics": [
+      "Windows 11",
+      "系统代理",
+      "Clash Verge Rev",
+      "v2rayN"
+    ],
+    "category": "进阶玩法",
+    "subcategory": "其他",
+    "title": "Clash Verge Rev 和 v2rayN 同时装，Windows 11 的代理到底指向谁？",
+    "description": "切换 Clash Verge Rev 和 v2rayN 后网页打不开？从 Windows 11 的代理地址查到本机监听进程，再处理退出后残留的代理。",
+    "date": "2026-11-30",
+    "href": "/articles/windows-system-proxy-two-clients.html",
+    "art": "windows-system-proxy-two-clients-v1-cover",
+    "articleArt": "windows-system-proxy-two-clients",
+    "artlabel": "Windows 的一条回环代理连到本机监听端口，旁边标出所属进程的 PID"
+  },
+  {
+    "id": "firefox-doh-status",
+    "topics": [
+      "Firefox",
+      "DNS over HTTPS",
+      "隐私安全"
+    ],
+    "category": "进阶玩法",
+    "subcategory": "隐私安全",
+    "title": "Firefox 的 DNS over HTTPS 显示未启用，先查哪里？",
+    "description": "在 Firefox 桌面版分清 DoH 的保护等级与当前状态，按网络、解析服务和管理策略排查，弄清何时会回退到系统 DNS。",
+    "date": "2026-11-30",
+    "href": "/articles/firefox-doh-status.html",
+    "art": "firefox-doh-status-v1-cover",
+    "articleArt": "firefox-doh-status",
+    "artlabel": "Firefox 的 DNS 保护等级和当前状态是两项独立信息"
+  },
+  {
+    "id": "tor-browser-16-0-3",
+    "topics": [
+      "Tor Browser",
+      "版本更新",
+      "Tails"
+    ],
+    "category": "进阶玩法",
+    "subcategory": "版本资讯",
+    "title": "Tor Browser 16.0.3 发布，桌面与 Android 都有安全更新",
+    "description": "Tor Browser 16.0.3 更新了桌面端的 Firefox、Android 端的 GeckoView 和随附的 Tor 内核。按你的设备和安装方式选择更新入口。",
+    "date": "2026-11-30",
+    "href": "/articles/tor-browser-16-0-3.html",
+    "art": "tor-browser-16-0-3-v1-cover",
+    "articleArt": "tor-browser-16-0-3",
+    "artlabel": "Tor Browser 16.0.3 版本文字，旁边是桌面浏览器和手机轮廓。"
+  },
+  {
     "id": "3x-ui-vless-reality",
     "topics": [
       "3x-ui",
