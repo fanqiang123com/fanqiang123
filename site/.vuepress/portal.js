@@ -30,6 +30,23 @@ export const toolResources = [
 
 export const articles = [
   {
+    "id": "jisou-shutdown",
+    "topics": [
+      "Telegram",
+      "极搜",
+      "隐私安全"
+    ],
+    "category": "进阶玩法",
+    "subcategory": "其他",
+    "title": "极搜宣布关停，12 月 7 日前处理退款申请",
+    "description": "极搜关闭 Telegram 资源搜索业务。核对哪类余额可退、从哪里确认退款入口，以及如何继续找公开频道。",
+    "date": "2026-12-03",
+    "href": "/articles/jisou-shutdown.html",
+    "art": "jisou-shutdown-v1-cover",
+    "articleArt": "jisou-shutdown",
+    "artlabel": "极搜灰色圆标旁的关停公告提示，退款申请须在 12 月 7 日前处理。"
+  },
+  {
     "id": "windows-system-proxy-two-clients",
     "topics": [
       "Windows 11",
