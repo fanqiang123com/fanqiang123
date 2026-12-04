@@ -30,6 +30,23 @@ export const toolResources = [
 
 export const articles = [
   {
+    "id": "jisou-scam-warning",
+    "topics": [
+      "Telegram",
+      "极搜",
+      "隐私安全"
+    ],
+    "category": "进阶玩法",
+    "subcategory": "隐私安全",
+    "title": "极搜退款防骗：旧客服号已非官方，先核对账号",
+    "description": "极搜提醒原客服用户名已不再由官方使用。退款前核对公告里的账号，遇到索要验证码或要求付费的私聊先停手。",
+    "date": "2026-12-04",
+    "href": "/articles/jisou-scam-warning.html",
+    "art": "jisou-scam-warning-v1-cover",
+    "articleArt": "jisou-scam-warning",
+    "artlabel": "黑底警示牌上写着“极搜退款防骗”，红色印章标明“旧客服已失效”。"
+  },
+  {
     "id": "jisou-shutdown",
     "topics": [
       "Telegram",

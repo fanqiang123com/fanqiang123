@@ -1,3 +1,4 @@
+import jisouScamWarning from './article-art/jisou-scam-warning.json'
 import jisouShutdown from './article-art/jisou-shutdown.json'
 import nov30Other from './article-art/windows-system-proxy-two-clients.json'
 import nov30Privacy from './article-art/firefox-doh-status.json'
@@ -22,6 +23,7 @@ import manualSubscriptionImport from './article-art/manual-subscription-import.j
 import genieProject from './article-art/genie-4-project-genie.json'
 
 export const articleArtwork = {
+  'jisou-scam-warning': jisouScamWarning,
   'jisou-shutdown': jisouShutdown,
   'windows-system-proxy-two-clients': nov30Other,
   'firefox-doh-status': nov30Privacy,
