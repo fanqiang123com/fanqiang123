@@ -1,3 +1,4 @@
+import postQuantumEncryption from './article-art/post-quantum-encryption.json'
 import jisouScamWarning from './article-art/jisou-scam-warning.json'
 import jisouShutdown from './article-art/jisou-shutdown.json'
 import nov30Other from './article-art/windows-system-proxy-two-clients.json'
@@ -23,6 +24,7 @@ import manualSubscriptionImport from './article-art/manual-subscription-import.j
 import genieProject from './article-art/genie-4-project-genie.json'
 
 export const articleArtwork = {
+  'post-quantum-encryption': postQuantumEncryption,
   'jisou-scam-warning': jisouScamWarning,
   'jisou-shutdown': jisouShutdown,
   'windows-system-proxy-two-clients': nov30Other,

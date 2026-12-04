@@ -30,6 +30,23 @@ export const toolResources = [
 
 export const articles = [
   {
+    "id": "post-quantum-encryption",
+    "topics": [
+      "后量子加密",
+      "ML-KEM",
+      "隐私安全"
+    ],
+    "category": "进阶玩法",
+    "subcategory": "隐私安全",
+    "title": "后量子加密是什么？用两个实验看懂 RSA 和 ML-KEM",
+    "description": "用两段可以本地运行的代码，比较 RSA 加密和 ML-KEM 密钥封装，再看 HTTPS、SSH 和代理节点该怎么判断有没有用上后量子方案。",
+    "date": "2026-12-05",
+    "href": "/articles/post-quantum-encryption.html",
+    "art": "post-quantum-encryption-v1-cover",
+    "articleArt": "post-quantum-encryption",
+    "artlabel": "剪纸钥匙和因数乘式代表经典 RSA，编纸方格两端的同款金色折纸代表 ML-KEM 建立的共享秘密。"
+  },
+  {
     "id": "jisou-scam-warning",
     "topics": [
       "Telegram",
