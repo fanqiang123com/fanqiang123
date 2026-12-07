@@ -30,6 +30,59 @@ export const toolResources = [
 
 export const articles = [
   {
+    "id": "opera-one-browser-connector",
+    "topics": [
+      "AI",
+      "Opera One",
+      "ChatGPT",
+      "Claude"
+    ],
+    "category": "进阶玩法",
+    "subcategory": "其他",
+    "title": "Opera One 接上 ChatGPT 或 Claude，可以直接比对打开的网页",
+    "description": "Opera One 桌面版可以把已打开的网页交给 ChatGPT 或 Claude 对比。看看免费账号怎么接入，以及网页内容、截图和浏览历史各有哪些权限。",
+    "date": "2026-12-07",
+    "href": "/articles/opera-one-browser-connector.html",
+    "art": "opera-one-browser-connector-v1-cover",
+    "articleArt": "opera-one-browser-connector",
+    "artlabel": "三个显示器的网页标签汇成一张规格对照表，按分辨率和接口逐项排列。"
+  },
+  {
+    "id": "clash-verge-single-domain-direct",
+    "topics": [
+      "Clash Verge Rev",
+      "Mihomo",
+      "规则分流",
+      "订阅"
+    ],
+    "category": "进阶玩法",
+    "subcategory": "规则分流",
+    "title": "Clash Verge Rev 怎么只让一个域名直连？",
+    "description": "给一份 Clash Verge Rev 订阅添加一条前置规则，让指定域名直连、其余域名继续按原规则走。用新连接验证命中，也能随时撤销。",
+    "date": "2026-12-07",
+    "href": "/articles/clash-verge-single-domain-direct.html",
+    "art": "clash-verge-single-domain-direct-v1-cover",
+    "articleArt": "clash-verge-single-domain-direct",
+    "artlabel": "在当前订阅的两条原规则上方，新增一行 example.com → DIRECT；后方的另一份订阅保持独立。"
+  },
+  {
+    "id": "sing-box-1-14-8",
+    "topics": [
+      "sing-box",
+      "版本更新",
+      "规则集"
+    ],
+    "category": "进阶玩法",
+    "subcategory": "版本资讯",
+    "title": "sing-box 1.14.8 发布，本地规则集改用共享文件监听",
+    "description": "sing-box 1.14.8 让本地规则集共享文件监听器，并修复 Linux ARM64 上 unshare 的崩溃。看看哪些用户适合优先更新，如何确认实际运行的版本。",
+    "date": "2026-12-07",
+    "href": "/articles/sing-box-1-14-8.html",
+    "art": "sing-box-1-14-8-v1-cover",
+    "articleArt": "sing-box-1-14-8",
+    "artlabel": "sing-box 1.14.8 版本文字与多份本地规则文件的示意图。"
+  },
+  {
     "id": "post-quantum-encryption",
     "topics": [
       "后量子加密",

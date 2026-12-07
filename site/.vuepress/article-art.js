@@ -1,3 +1,6 @@
+import dec07Other from './article-art/opera-one-browser-connector.json'
+import dec07Rules from './article-art/clash-verge-single-domain-direct.json'
+import dec07Version from './article-art/sing-box-1-14-8.json'
 import postQuantumEncryption from './article-art/post-quantum-encryption.json'
 import jisouScamWarning from './article-art/jisou-scam-warning.json'
 import jisouShutdown from './article-art/jisou-shutdown.json'
@@ -24,6 +27,9 @@ import manualSubscriptionImport from './article-art/manual-subscription-import.j
 import genieProject from './article-art/genie-4-project-genie.json'
 
 export const articleArtwork = {
+  'opera-one-browser-connector': dec07Other,
+  'clash-verge-single-domain-direct': dec07Rules,
+  'sing-box-1-14-8': dec07Version,
   'post-quantum-encryption': postQuantumEncryption,
   'jisou-scam-warning': jisouScamWarning,
   'jisou-shutdown': jisouShutdown,
