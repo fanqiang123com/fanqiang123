@@ -30,6 +30,60 @@ export const toolResources = [
 
 export const articles = [
   {
+    "id": "telegram-phone-privacy",
+    "topics": [
+      "Telegram",
+      "手机号",
+      "联系人",
+      "隐私安全"
+    ],
+    "category": "进阶玩法",
+    "subcategory": "隐私安全",
+    "title": "Telegram 隐藏手机号后，别人还能用号码找到我吗？",
+    "description": "在 Telegram 安卓版分别设置谁能看到手机号、谁能用号码找到你。查清联系人同步和群组例外的影响，再用自己的两个账号验证。",
+    "date": "2026-12-14",
+    "href": "/articles/telegram-phone-privacy.html",
+    "art": "telegram-phone-privacy-v1-cover",
+    "articleArt": "telegram-phone-privacy",
+    "artlabel": "从账号资料看手机号，和从手机号找账号，是两个方向的隐私设置。"
+  },
+  {
+    "id": "mihomo-1-19-35",
+    "topics": [
+      "Mihomo",
+      "规则分流",
+      "版本更新",
+      "Clash Verge Rev"
+    ],
+    "category": "进阶玩法",
+    "subcategory": "版本资讯",
+    "title": "Mihomo v1.19.35 修复两类分流问题，哪些用户该升级？",
+    "description": "域名带大写字母，或在 Linux 上按进程分流时，旧版 Mihomo 可能跳过本该命中的规则。看看 v1.19.35 修了什么，如何在 Clash Verge Rev 和命令行里核对内核版本。",
+    "date": "2026-12-14",
+    "href": "/articles/mihomo-1-19-35.html",
+    "art": "mihomo-1-19-35-v1-cover",
+    "articleArt": "mihomo-1-19-35",
+    "artlabel": "Mihomo v1.19.35 标识与域名规则匹配示意图"
+  },
+  {
+    "id": "gemini-notebook-web-search",
+    "topics": [
+      "AI",
+      "Gemini Notebook",
+      "网页阅读",
+      "Tor Browser"
+    ],
+    "category": "进阶玩法",
+    "subcategory": "其他",
+    "title": "Gemini Notebook 可以关闭网页搜索了，怎么只查一份更新公告？",
+    "description": "关掉网页搜索，Gemini Notebook 仍能读你添加的网页。用 Tor Browser 16.0.4 公告试一试，分清桌面版和 Android 版各自更新了什么，再点开引用核对原文。",
+    "date": "2026-12-14",
+    "href": "/articles/gemini-notebook-web-search.html",
+    "art": "gemini-notebook-web-search-v1-cover",
+    "articleArt": "gemini-notebook-web-search",
+    "artlabel": "一条书签从笔记中的摘录连到更新公告上的高亮原文，旁边的网页搜索图标已变淡。"
+  },
+  {
     "id": "opera-one-browser-connector",
     "topics": [
       "AI",

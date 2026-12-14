@@ -1,3 +1,6 @@
+import dec14Privacy from './article-art/telegram-phone-privacy.json'
+import dec14Version from './article-art/mihomo-1-19-35.json'
+import dec14Other from './article-art/gemini-notebook-web-search.json'
 import dec07Other from './article-art/opera-one-browser-connector.json'
 import dec07Rules from './article-art/clash-verge-single-domain-direct.json'
 import dec07Version from './article-art/sing-box-1-14-8.json'
@@ -27,6 +30,9 @@ import manualSubscriptionImport from './article-art/manual-subscription-import.j
 import genieProject from './article-art/genie-4-project-genie.json'
 
 export const articleArtwork = {
+  'telegram-phone-privacy': dec14Privacy,
+  'mihomo-1-19-35': dec14Version,
+  'gemini-notebook-web-search': dec14Other,
   'opera-one-browser-connector': dec07Other,
   'clash-verge-single-domain-direct': dec07Rules,
   'sing-box-1-14-8': dec07Version,
