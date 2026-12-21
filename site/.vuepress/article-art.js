@@ -1,3 +1,6 @@
+import dec21Rules from './article-art/clash-verge-process-rule.json'
+import dec21Other from './article-art/chatgpt-codex-intel-mac-support.json'
+import dec21Version from './article-art/clash-verge-rev-2-6-0.json'
 import dec14Privacy from './article-art/telegram-phone-privacy.json'
 import dec14Version from './article-art/mihomo-1-19-35.json'
 import dec14Other from './article-art/gemini-notebook-web-search.json'
@@ -30,6 +33,9 @@ import manualSubscriptionImport from './article-art/manual-subscription-import.j
 import genieProject from './article-art/genie-4-project-genie.json'
 
 export const articleArtwork = {
+  'clash-verge-process-rule': dec21Rules,
+  'chatgpt-codex-intel-mac-support': dec21Other,
+  'clash-verge-rev-2-6-0': dec21Version,
   'telegram-phone-privacy': dec14Privacy,
   'mihomo-1-19-35': dec14Version,
   'gemini-notebook-web-search': dec14Other,

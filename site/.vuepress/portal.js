@@ -30,6 +30,60 @@ export const toolResources = [
 
 export const articles = [
   {
+    "id": "clash-verge-process-rule",
+    "topics": [
+      "Clash Verge Rev",
+      "Mihomo",
+      "进程分流",
+      "规则分流"
+    ],
+    "category": "进阶玩法",
+    "subcategory": "规则分流",
+    "title": "Clash Verge Rev 按进程分流，怎么确认规则命中了？",
+    "description": "用 Windows 上 VLC 的一条播放连接，在 Clash Verge Rev 2.6.0 里设置进程规则。对照新连接的「规则」和「链路」，分清按路径、按名称和按域名直连，再撤销测试规则。",
+    "date": "2026-12-21",
+    "href": "/articles/clash-verge-process-rule.html",
+    "art": "clash-verge-process-rule-v1-cover",
+    "articleArt": "clash-verge-process-rule",
+    "artlabel": "两次音频播放都直连，分别命中了域名和播放器路径"
+  },
+  {
+    "id": "chatgpt-codex-intel-mac-support",
+    "topics": [
+      "AI",
+      "ChatGPT",
+      "Codex",
+      "Intel Mac"
+    ],
+    "category": "进阶玩法",
+    "subcategory": "其他",
+    "title": "ChatGPT 和 Codex 将结束对 Intel Mac 的官方支持，谁需要迁移？",
+    "description": "只用 ChatGPT 聊天，原来的 Intel Mac 还能继续用网页版。分清 1 月 15 日和 1 月 30 日两项变化，检查桌面应用、本地项目和 Codex 定时任务。",
+    "date": "2026-12-21",
+    "href": "/articles/chatgpt-codex-intel-mac-support.html",
+    "art": "chatgpt-codex-intel-mac-support-v2-cover",
+    "articleArt": "chatgpt-codex-intel-mac-support",
+    "artlabel": "Intel Mac 上方仍有聊天气泡，用户将夹着小闹钟的项目文件夹移到另一台电脑旁。"
+  },
+  {
+    "id": "clash-verge-rev-2-6-0",
+    "topics": [
+      "Clash Verge Rev",
+      "版本更新",
+      "Mihomo",
+      "TUN"
+    ],
+    "category": "进阶玩法",
+    "subcategory": "版本资讯",
+    "title": "Clash Verge Rev 2.6.0 修复订阅切换问题，连接可按协议筛选",
+    "description": "Clash Verge Rev 2.6.0 修复了订阅切换不生效、手动检查更新弹窗空白和 macOS 关闭 TUN 后 DNS 未恢复的问题。「连接」页还可以按 TCP 或 UDP 筛选。",
+    "date": "2026-12-21",
+    "href": "/articles/clash-verge-rev-2-6-0.html",
+    "art": "clash-verge-rev-2-6-0-v1-cover",
+    "articleArt": "clash-verge-rev-2-6-0",
+    "artlabel": "Clash Verge Rev 白色猫脸图标与 2.6.0 版本号"
+  },
+  {
     "id": "telegram-phone-privacy",
     "topics": [
       "Telegram",

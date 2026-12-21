@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "id": "chatgpt-codex-intel-mac-support",
+  "headerPosition": "50% 60%",
+  "watermark": {
+    "name": "翻墙123",
+    "url": "fanqiang123.com"
+  },
+  "inline": [
+    {
+      "src": "/art/chatgpt-codex-intel-mac-support-v2-inline-600.webp",
+      "width": 600,
+      "height": 200,
+      "bytes": 33830
+    },
+    {
+      "src": "/art/chatgpt-codex-intel-mac-support-v2-inline-900.webp",
+      "width": 900,
+      "height": 300,
+      "bytes": 68726
+    },
+    {
+      "src": "/art/chatgpt-codex-intel-mac-support-v2-inline-1800.webp",
+      "width": 1800,
+      "height": 600,
+      "bytes": 170986
+    }
+  ],
+  "header": [
+    {
+      "src": "/art/chatgpt-codex-intel-mac-support-v2-header-900.webp",
+      "width": 900,
+      "height": 300,
+      "bytes": 62706
+    },
+    {
+      "src": "/art/chatgpt-codex-intel-mac-support-v2-header-1600.webp",
+      "width": 1600,
+      "height": 534,
+      "bytes": 175098
+    },
+    {
+      "src": "/art/chatgpt-codex-intel-mac-support-v2-header-2160.webp",
+      "width": 2160,
+      "height": 720,
+      "bytes": 175106
+    }
+  ]
+}
