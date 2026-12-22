@@ -30,6 +30,22 @@ export const toolResources = [
 
 export const articles = [
   {
+    "id": "punyo-offer",
+    "topics": [
+      "Punyo",
+      "优惠码",
+      "订阅"
+    ],
+    "category": "机场信息",
+    "title": "Punyo 机场套餐与试用：首月 12 元 150GB，7 天 30GB",
+    "description": "对比 Punyo 月付、季付、年付和不限时流量包，查看首月八折和 7 天 30GB 试用。",
+    "date": "2026-12-22",
+    "href": "/articles/punyo-offer.html",
+    "art": "punyo-offer-v1-cover",
+    "articleArt": "punyo-offer",
+    "artlabel": "深蓝色背景上的 Punyo 字标和沿蓝色光轨向右上方飞行的白色纸飞机。"
+  },
+  {
     "id": "clash-verge-process-rule",
     "topics": [
       "Clash Verge Rev",

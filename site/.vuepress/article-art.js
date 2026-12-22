@@ -1,3 +1,4 @@
+import punyoOffer from './article-art/punyo-offer.json'
 import dec21Rules from './article-art/clash-verge-process-rule.json'
 import dec21Other from './article-art/chatgpt-codex-intel-mac-support.json'
 import dec21Version from './article-art/clash-verge-rev-2-6-0.json'
@@ -33,6 +34,7 @@ import manualSubscriptionImport from './article-art/manual-subscription-import.j
 import genieProject from './article-art/genie-4-project-genie.json'
 
 export const articleArtwork = {
+  'punyo-offer': punyoOffer,
   'clash-verge-process-rule': dec21Rules,
   'chatgpt-codex-intel-mac-support': dec21Other,
   'clash-verge-rev-2-6-0': dec21Version,
